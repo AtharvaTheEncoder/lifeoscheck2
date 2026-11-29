@@ -1,0 +1,63 @@
+:root {
+  color-scheme: dark;
+  --canvas: #131313;
+  --sidebar: #181817;
+  --surface: #20201f;
+  --hover: #2e2e2a;
+  --line: #373734;
+  --text: #f8f6ee;
+  --muted: #c6c4bd;
+  --faint: #a7a69f;
+  --yellow: #ffda59;
+  --accent: var(--yellow);
+  --radius: 16px;
+  --gutter: clamp(1.1rem, 3vw, 3.25rem);
+  --sidebar-width: 234px;
+  --font: "DM Sans", "Segoe UI", sans-serif;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --lav: #3b304c;
+  --lav-ink: #e8d9fd;
+  --peach: #48342b;
+  --peach-ink: #ffdecb;
+  --mint: #293e33;
+  --mint-ink: #d4f1da;
+  --blue: #2c3a4d;
+  --blue-ink: #d8e6ff;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --canvas: #fbfaf7;
+  --sidebar: #fffefa;
+  --surface: #fff;
+  --hover: #f2f0ea;
+  --line: #d9d7cf;
+  --text: #201f1b;
+  --muted: #53524c;
+  --faint: #68665e;
+  --accent: #795b00;
+  --lav: #e9def8;
+  --lav-ink: #3b2a4f;
+  --peach: #fbe0ce;
+  --peach-ink: #4c3021;
+  --mint: #dbeedc;
+  --mint-ink: #233e2a;
+  --blue: #dce7fb;
+  --blue-ink: #253a53;
+}
+.violet,
+.rose {
+  --ink: var(--lav-ink);
+  --tint: var(--lav);
+}
+.amber {
+  --ink: var(--peach-ink);
+  --tint: var(--peach);
+}
+.mint {
+  --ink: var(--mint-ink);
+  --tint: var(--mint);
+}
+.blue {
+  --ink: var(--blue-ink);
+  --tint: var(--blue);
+}
